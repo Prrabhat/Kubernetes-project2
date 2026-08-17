@@ -1,0 +1,58 @@
+ gcloud container clusters get-credentials project1 --region asia-east2 --project project-cadb92ae-f163-45a7-869
+    2  cd 
+    3  git clone https://github.com/GoogleCloudPlatform/microservices-demo.git
+    4  cd microservices-demo/
+    5  ls
+    6  cd release/
+    7  ls
+    8  kubectl get po
+    9  kubectl get svc
+   10  kubectl get deploy
+   11  kubectl create -f kubernetes-manifests.yaml
+   12  kubectl get po
+   13  history
+   14  kubectl get svc
+   15  kubectl get po
+   16  kubectl delete po paymentservice-6fb99579c7-7gbkr
+   17  kubectl get po
+   18  kubectl get deploy
+   19  kubectl delete deploy paymentservice
+   20  kubectl grt deploy
+   21  kubectl get deploy
+   22  kubectl get po
+   23  ls
+   24  kubectl apply -f kubernetes-manifests.yaml
+   25  kubectl get po
+   26  kubectl get deploy
+   27  kubectl delete deploy checkoutservice
+   28  kubectl get deploy
+   29  ls
+   30  cd ..
+   31  cd kubernetes-manifests/
+   32  ls
+   33  kubectl apply -f checkoutservice.yaml
+   34  kubectl get deploy
+   35  kubectl get po
+   36  kubectl get svc
+   37  gcloud container clusters get-credentials project2 --region asia-east2 --project project-cadb92ae-f163-45a7-869
+   38  kubectl get po
+   39  gcloud container clusters get-credentials project2 --region asia-east2 --project project-cadb92ae-f163-45a7-869
+   40  kubectl get po
+   41  vi nginx-deployment.yaml
+   42  kubectl apply -f nginx-deployment.yaml
+   43  kubectl get po
+   44  kubectl describe deployment nginx-deployment
+   45  kubectl expose deployment nginx-deployment --type=LoadBalancer --port=80 --name=nginx-service
+   46  kubectl get svc
+   47  kubectl get apiservices | grep metrics
+   48  kubectl get hpa
+   49  kubectl autoscale deployment nginx-deployment --cpu-percent=2 --min=2 --max=5
+   50  kubectl get hpa
+   51  kubectl get po
+   52  kubectl get hpa
+   53  kubectl get po -w
+   54  kubectl get po
+   55  kubectl delete hpa nginx-deployment
+   56  kubectl delete deployment nginx-deployment
+   57  kubectl delete svc nginx-service
+   58  history
